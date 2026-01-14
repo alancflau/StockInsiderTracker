@@ -1,0 +1,6 @@
+fastapi==0.115.2        # Latest stable [web:114]
+uvicorn[standard]==0.38.0  # ASGI server w/ extras [web:118][web:124]
+selenium==4.32.0        # WebDriver [web:119]
+webdriver-manager==4.0.2 # Chrome auto-mgr [web:120]
+pandas==2.3.2           # Data handling [web:121]
+python-dotenv==1.1.0    # .env loader [web:122]
